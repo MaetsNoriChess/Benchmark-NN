@@ -21,6 +21,6 @@ The net was regularly put to the test as it trained:
 Choose your colour, then press **Spar**. Click a piece, then its destination square. You can save your game as a PGN.
 
 ## Credits
-© 2026 MaetsNori. All rights reserved.
+© 2026 MaetsNori.
 
 Chess pieces: [“Staunty” by sadsnake1](https://github.com/lichess-org/lila/tree/master/public/piece/staunty), licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The pieces keep their own licence.
