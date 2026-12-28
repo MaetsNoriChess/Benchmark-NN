@@ -25,7 +25,7 @@ const spawn=fn=>{const k=new Worker(url);k.postMessage({init:1,tables,eg:EGW,zer
 let hist=[],sans=[],ply=0,busy=false;
 const START=[-4,-2,-3,-5,-6,-3,-2,-4,...Array(8).fill(-1),...Array(32).fill(0),...Array(8).fill(1),4,2,3,5,6,3,2,4];
 function controls(){const n=sans.length;const playing=!!player&&!G?.status;$('resign').disabled=busy||!playing;$('clear').disabled=busy||playing;
-  for(const k of['new','who'])$(k).disabled=busy||playing;if(typeof url!=='string')$('new').disabled=true;
+  for(const k of['new','who'])$(k).disabled=busy||!!G;if(typeof url!=='string')$('new').disabled=true;
   $('back').disabled=busy||ply<1;$('fwd').disabled=busy||ply>=n;$('pgn').disabled=busy||!n;$('ply').textContent=(ply?Math.ceil(ply/2)+(ply%2?'. ':'… ')+sans[ply-1]:n?'Start':playing&&G&&!busy?'Your move':'')+(busy?' (thinking)':'');}
 function step(d){ply+=d;sel=-1;$('promo').innerHTML='';board();controls();}
 $('back').onclick=()=>step(-1);$('fwd').onclick=()=>step(1);
