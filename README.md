@@ -1,7 +1,5 @@
 # Benchmark NN 33210
 
-[Play it in your browser](https://maetsnorichess.github.io/Benchmark-NN/)
-
 ## About
 Benchmark NN is a chess neural network that began knowing only common piece values (pawn = 1, knight = 3.2, bishop = 3.3, rook = 5, queen = 9) and the legal rules of the game.
 
