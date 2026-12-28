@@ -1,4 +1,4 @@
-# Benchmark NN 33210
+# Benchmark NN 36021
 
 [Play it in your browser](https://maetsnorichess.github.io/Benchmark-NN/)
 
