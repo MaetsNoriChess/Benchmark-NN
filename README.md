@@ -18,7 +18,7 @@ The net was regularly put to the test as it trained:
 4. **Repeat.** Training then carries on. If any net scores below 45% in a challenge match, it is removed and the previous best net continues training.
 
 ## Playing
-Choose your colour and the engine's thinking time, then press **Spar**. Click a piece, then its destination square. You can save your game as a PGN.
+Choose your colour, then press **Spar**. Click a piece, then its destination square. You can save your game as a PGN.
 
 ## Credits
 © 2026 MaetsNori. All rights reserved.
