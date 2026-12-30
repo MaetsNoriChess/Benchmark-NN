@@ -5,20 +5,20 @@
 ## About
 Benchmark NN is a chess neural network that began knowing only common piece values (pawn = 1, knight = 3.2, bishop = 3.3, rook = 5, queen = 9) and the legal rules of the game.
 
-First, an endgame net was trained on randomized positions (king and queen vs. king, king and rook vs. king, king and pawn vs. king), to discover how to deliver mate and how to defend against it (KBBvK and KBNvK endings are handled by solved tables). Then the main net was shown the opening position and left to discover chess through self-play alone. The training speed was: 10ms per move, about 70 games per minute. Approximately 4,000 games per hour. 
+First, an endgame net was trained on randomized positions (king and queen vs. king, king and rook vs. king, king and pawn vs. king), to discover how to deliver mate and how to defend against it (KBBvK and KBNvK endings are handled by solved tables). Then the main net was shown the opening position and left to discover chess through self-play alone. The training speed was: 10ms per move, about 70 games per minute, played on 3 cores (3 simultaneous games). Approximately 4,000 games per hour. 
 
-This net version is frozen: it doesn't learn from your games. It looks ahead using a basic alpha-beta search.
+This net version is fixed: it doesn't learn from your games. It looks ahead using a basic alpha-beta search.
 
 ## How it was tested
-The net was regularly put to the test as it trained:
+The network is regularly evaluated as it trains:
 
 1. **Train.** The net plays games against itself, learning as it goes.
 2. **Challenge.** Every 1,000 games, the current net plays a 100-game match against the previous best net.
 3. **Confirm.** If the current net scores at least 55%, it plays another 50-game confirmation match. Scoring 50% or more here promotes to the new best net.
-4. **Repeat.** Training then carries on. If any net scores below 45% in a challenge match, it is removed and the previous best net continues training.
+4. **Repeat.** Training then carries on. If any net scores below 45% in a challenge match, the trainer rolls back to the previous best net continues training.
 
 ## Playing
-Choose your colour, then press **Spar**. Click a piece, then its destination square. You can save your game as a PGN.
+Choose your colour, choose how much time per move you'd like the engine to think, then press **Spar**. Click a piece, then its destination square. You can save your game as a PGN. Enjoy!
 
 ## Credits
 © 2026 MaetsNori.
