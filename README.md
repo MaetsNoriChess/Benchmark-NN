@@ -16,13 +16,13 @@ The network is regularly evaluated as it trains:
 
 1. **Train.** The net plays games against itself, learning as it goes. 20% of training games have intentional noise and randomness introduced into the first few moves, to help the net experience more variety in imbalances and  positions.
 2. **Challenge.** Every 1,000 games, the current net plays a 100-game match against the previous best net.
-3. **Confirm.** If the current net scores at least 55%, it plays another 50-game confirmation match. Scoring higher than 50% here promotes to the new best net.
+3. **Confirm.** If the current net scores at least 52.5%, it plays another 100-game confirmation match. Scoring 52.5% here or higher promotes to the new best net.
 4. **Repeat.** Training then carries on. If any net scores below 45% in a challenge match, the trainer rolls back to the previous best net and continues training.
 
 ## Playing
-Choose your colour, choose how much time per move you'd like the engine to think, then press **Spar**. To make a move, click a pawn or piece, then its destination square. (To avoid the engine always playing the same line(s), its first move is randomized, among its preferred choices.) You can save your game as a PGN, if you like. Enjoy!
+Pick your color, how much time per move you'd like the engine to think, then press **Spar**. To make a move, click a pawn or piece, then its destination square. (To avoid the engine always playing the same lines, its first move is randomized, among its preferred choices.) You can save your game as a PGN, if you like. Enjoy!
 
 ## Credits
-© 2026 MaetsNori.
+© 2026-2027 MaetsNori.
 
 Chess pieces: [“Staunty” by sadsnake1](https://github.com/lichess-org/lila/tree/master/public/piece/staunty), licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The pieces keep their own licence.
