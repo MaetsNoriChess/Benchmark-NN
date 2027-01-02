@@ -20,7 +20,7 @@ The network is regularly evaluated as it trains:
 4. **Repeat.** Training then carries on. If any net scores below 45% in a challenge match, the trainer rolls back to the previous best net and continues training.
 
 ## Playing
-Pick your color, how much time per move you'd like the engine to think, then press **Spar**. To make a move, click a pawn or piece, then its destination square. (To avoid the engine always playing the same lines, its first move is randomized, among its preferred choices.) You can save your game as a PGN, if you like. Enjoy!
+Pick a bot, choose White or Black, and tap **Play**. "Benchmark Zero" is a cheerful, untrained beginner, great for casual games, while "Benchmark NN" is a serious challenge: the learning network itself. Each has its own character card and chats as you play. (To avoid NN always playing the same lines, its first move is randomized, among its preferred choices.) You can save your game as a PGN, if you like. Enjoy!
 
 ## Credits
 © 2026-2027 MaetsNori.
